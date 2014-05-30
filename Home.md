@@ -9,7 +9,7 @@ Librairie
 - ![](wiki/attachments/lightbulb.gif) workflow
 La segmentation est le classement hiérarchique d'objets par ensembles reposant sur des caractéristiques communes :
 
-![Alt attribute text Here](wiki/attachments/segmentation01.png)
+![Alt attribute text Here](attachments/segmentation01.png)
 
 ## Mise en place
 
