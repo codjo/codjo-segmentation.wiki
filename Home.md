@@ -3,7 +3,7 @@
 Librairie de segmentation.
 ##### Famille
 Librairie
-##### Caratéristique
+##### Caractéristique
 - ![](wiki/attachments/lightbulb_on.gif) [[aspect|aspect in codjo-segmentation]]
 - ![](wiki/attachments/lightbulb.gif) security
 - ![](wiki/attachments/lightbulb.gif) workflow
