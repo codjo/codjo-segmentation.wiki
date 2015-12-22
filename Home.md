@@ -13,8 +13,8 @@ La segmentation est le classement hiérarchique d'objets par ensembles reposant 
 
 ## Mise en place
 
-* [[Intégration|Intégration de codjo-segmentation]] dans un projet
-* [[Utilisation|Utilisation de codjo-segmentation]] de la librairie
+* Intégration dans un projet
+* Utilisation de la librairie
 
 ## Utilisation avancée
 
