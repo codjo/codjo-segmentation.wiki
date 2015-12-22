@@ -74,58 +74,58 @@ Ce fichier est composé des balises 'family', qui permettent de déclarer la tab
 
 #### &lt;family&gt;
 
-La balise <family> contient les attributs suivant :
+La balise &lt;family&gt; contient les attributs suivant :
 * id - nom de famille
 * root - table source
 * destination - table de resultats
 
 #### &lt;arguments&gt;
 
-La balise <arguments> contient une liste de champs utilisés comme paramètre dans les where clause de sélection des données et de rafraichissement de la table des résultats de la segmentation.
+La balise &lt;arguments&gt; contient une liste de champs utilisés comme paramètre dans les where clause de sélection des données et de rafraichissement de la table des résultats de la segmentation.
 
 Chacun de ces paramètres est défini à l'aide de la balise <name> (voir l'exemple ci-dessous).
 
 #### &lt;functions&gt;
 
-La balise <functions> permet l'affichage des variables definies dans la lib comme champs de calcul pour les formules des poches.
+La balise &lt;functions&gt; permet l'affichage des variables definies dans la lib comme champs de calcul pour les formules des poches.
 
 #### &lt;delete-config&gt;
 
-La balise <delete-config> définit la requête pour supprimer des données dans la table de resultats avant de lancer la segmentation. La balise <join-key> (voir ci-dessous) peut être utilisée si nécessaire.
+La balise &lt;delete-config&gt; définit la requête pour supprimer des données dans la table de resultats avant de lancer la segmentation. La balise &lt;join-key&gt; (voir ci-dessous) peut être utilisée si nécessaire.
 
 #### &lt;select-config&gt;
 
-La balise <select-config> definit la requête utilisée par la moteur de segmentation pour récupérer les données sources. La balise <join-key> (voir ci-dessous) peut être utilisée si nécessaire.
+La balise &lt;select-config&gt; definit la requête utilisée par la moteur de segmentation pour récupérer les données sources. La balise &lt;join-key&gt; (voir ci-dessous) peut être utilisée si nécessaire.
 
 #### &lt;where-clause&gt;
 
-La balise <where-clause> contient les conditions de sélection pour les requêtes du <select-config> et <delete-config>.
+La balise &lt;where-clause&gt; contient les conditions de sélection pour les requêtes du &lt;select-config&gt; et &lt;delete-config&gt;.
 
 #### &lt;join-key&gt; et &lt;part&gt;
 
-La balise est utilisée pour prendre en compte des tables supplémentaires dans les requêtes du <select-config> et du <delete-config>
+La balise est utilisée pour prendre en compte des tables supplémentaires dans les requêtes du &lt;select-config&gt; et du &lt;delete-config&gt;
 * left - nom de la table du côté gauche de la jointure
 * type - type de jointure : left ou inner
 * right - nom de la table du côté droit de la jointure
 
-Les colonnes prises en comptes dans la jointures sont spécifiées par la balise <part>
+Les colonnes prises en comptes dans la jointures sont spécifiées par la balise &lt;part&gt;
 * left - nom de la colonne du côté gauche de la jointure
 * operator - operateur pour la jointure
 * right - nom de la colonne du côté droit de la jointure
 
 #### &lt;result-config&gt;
 
-La balise <result-config> permet la sélection des données de résultat de la segmentation.
+La balise &lt;result-config&gt; permet la sélection des données de résultat de la segmentation.
 
-Sa construction est similaire à celle de la balise <select-config> avec la liste des colonnes à afficher.
+Sa construction est similaire à celle de la balise &lt;select-config&gt; avec la liste des colonnes à afficher.
 
 #### &lt;column&gt;
 
-La balise <column> permet de spécifier une colonne à afficher dans la liste des résultats. Les attributs label (libellé de la colonne affichée), value (nom du champ associé) et table (table d'appartenance du champ concerné) sont indispensables.
+La balise &lt;column&gt; permet de spécifier une colonne à afficher dans la liste des résultats. Les attributs label (libellé de la colonne affichée), value (nom du champ associé) et table (table d'appartenance du champ concerné) sont indispensables.
 
-h5. <requetor>
+#### &lt;requetor&gt;
 
-La balise <requetor> (facultative) permet la génération automatique d'un filtre requeteur dans l'écran d'affichage des résultats (Voir exemple ci-dessous. "allSleeveSecurity" désigne le nom d'un handler-requetor défini sur la table de résultat AP_SLEEVE_SECURITY).
+La balise &lt;requetor&gt; (facultative) permet la génération automatique d'un filtre requeteur dans l'écran d'affichage des résultats (Voir exemple ci-dessous. "allSleeveSecurity" désigne le nom d'un handler-requetor défini sur la table de résultat AP_SLEEVE_SECURITY).
 ```xml
     <result-config>
         <requetor>allSleeveSecurity</requetor>
@@ -141,15 +141,15 @@ La balise <requetor> (facultative) permet la génération automatique d'un filtr
         <column label="Date de création" value="CREATION_DATETIME" table="AP_SLEEVE_SECURITY"/>
     </result-config>
 ```
-L'utilisation simultanée de la balise <requetor> et de tables liées (balise <join-key>) dans le bloc <result-config> est désormais **possible**.
+L'utilisation simultanée de la balise &lt;requetor&gt; et de tables liées (balise &lt;join-key&gt;) dans le bloc &lt;result-config&gt; est désormais **possible**.
 
-#### <gui>
+#### &lt;gui&gt;
 
-h5. <variables>
+##### &lt;variables&gt;
 
-La balise <variables> listent les variables disponibles.
+La balise &lt;variables&gt; listent les variables disponibles.
 
-h5. <variable>
+##### &lt;variable&gt;
 
 La balise <variable> permet d'utiliser les champs calculés définis dans la lib.
 * name
