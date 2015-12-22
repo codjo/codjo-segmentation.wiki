@@ -72,7 +72,7 @@ Ce fichier contient toutes les tables sources et cibles utilisées comme donnée
 
 Ce fichier est composé des balises 'family', qui permettent de déclarer la table source de données à segmenter et la table résultat de la segmentation. Il contient la définition des différentes expressions sql utilisables par le moteur (where, delete, jointure), ainsi que les champs utilisables dans l'écran de paramétrage. Il contient aussi les fonctions qui peuvent être utilisées pour definir les différentes poches.
 
-#### &lt;family&gt;
+### &lt;family&gt;
 
 La balise &lt;family&gt; contient les attributs suivant :
 * id - nom de famille
@@ -143,9 +143,9 @@ La balise &lt;requetor&gt; (facultative) permet la génération automatique d'un
 ```
 L'utilisation simultanée de la balise &lt;requetor&gt; et de tables liées (balise &lt;join-key&gt;) dans le bloc &lt;result-config&gt; est désormais **possible**.
 
-#### &lt;gui&gt;
+### &lt;gui&gt;
 
-##### &lt;variables&gt;
+#### &lt;variables&gt;
 
 La balise &lt;variables&gt; listent les variables disponibles.
 
@@ -157,7 +157,7 @@ La balise &lt;variable&gt; permet d'utiliser les champs calculés définis dans 
 * comment
 * sqlType
 
-##### &lt;filters&gt;
+#### &lt;filters&gt;
 
 La balise &lt;filters&gt; listent les champs qui sont pas disponibles dans la GUI
 
