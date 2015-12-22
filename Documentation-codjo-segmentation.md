@@ -72,36 +72,36 @@ Ce fichier contient toutes les tables sources et cibles utilisées comme donnée
 
 Ce fichier est composé des balises 'family', qui permettent de déclarer la table source de données à segmenter et la table résultat de la segmentation. Il contient la définition des différentes expressions sql utilisables par le moteur (where, delete, jointure), ainsi que les champs utilisables dans l'écran de paramétrage. Il contient aussi les fonctions qui peuvent être utilisées pour definir les différentes poches.
 
-#### <family>
+#### &lt;family&gt;
 
 La balise <family> contient les attributs suivant :
 * id - nom de famille
 * root - table source
 * destination - table de resultats
 
-h5. <arguments>
+#### &lt;arguments&gt;
 
 La balise <arguments> contient une liste de champs utilisés comme paramètre dans les where clause de sélection des données et de rafraichissement de la table des résultats de la segmentation.
 
 Chacun de ces paramètres est défini à l'aide de la balise <name> (voir l'exemple ci-dessous).
 
-h5. <functions>
+#### &lt;functions&gt;
 
 La balise <functions> permet l'affichage des variables definies dans la lib comme champs de calcul pour les formules des poches.
 
-h5. <delete-config>
+#### &lt;delete-config&gt;
 
 La balise <delete-config> définit la requête pour supprimer des données dans la table de resultats avant de lancer la segmentation. La balise <join-key> (voir ci-dessous) peut être utilisée si nécessaire.
 
-h5. <select-config>
+#### &lt;select-config&gt;
 
 La balise <select-config> definit la requête utilisée par la moteur de segmentation pour récupérer les données sources. La balise <join-key> (voir ci-dessous) peut être utilisée si nécessaire.
 
-h5. <where-clause>
+#### &lt;where-clause&gt;
 
 La balise <where-clause> contient les conditions de sélection pour les requêtes du <select-config> et <delete-config>.
 
-h5. <join-key> et <part>
+#### &lt;join-key&gt; et &lt;part&gt;
 
 La balise est utilisée pour prendre en compte des tables supplémentaires dans les requêtes du <select-config> et du <delete-config>
 * left - nom de la table du côté gauche de la jointure
@@ -113,13 +113,13 @@ Les colonnes prises en comptes dans la jointures sont spécifiées par la balise
 * operator - operateur pour la jointure
 * right - nom de la colonne du côté droit de la jointure
 
-h5. <result-config>
+#### &lt;result-config&gt;
 
 La balise <result-config> permet la sélection des données de résultat de la segmentation.
 
 Sa construction est similaire à celle de la balise <select-config> avec la liste des colonnes à afficher.
 
-h5. <column>
+#### &lt;column&gt;
 
 La balise <column> permet de spécifier une colonne à afficher dans la liste des résultats. Les attributs label (libellé de la colonne affichée), value (nom du champ associé) et table (table d'appartenance du champ concerné) sont indispensables.
 
