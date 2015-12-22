@@ -1,9 +1,9 @@
 ## Point d'aspect
 
-* ```segmentation.pre``` \- point d'aspect englobant le ```sendAudit``` pour les audits de type ```PRE```.
-**** Aucun argument
-* ```segmentation.post``` \- point d'aspect englobant le ```sendAudit``` pour les audits de type ```POST```.
-**** Aucun argument
+* ```segmentation.pre``` \- point d'aspect englobant le ```sendAudit``` pour les audits de type ```PRE```.<br/> 
+  * Aucun argument
+* ```segmentation.post``` \- point d'aspect englobant le ```sendAudit``` pour les audits de type ```POST```.<br/>
+  * Aucun argument
 
 <u>Exemple</u>
 ```xml
