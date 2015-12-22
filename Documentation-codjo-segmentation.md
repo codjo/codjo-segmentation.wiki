@@ -151,19 +151,19 @@ La balise &lt;variables&gt; listent les variables disponibles.
 
 ##### &lt;variable&gt;
 
-La balise <variable> permet d'utiliser les champs calculés définis dans la lib.
+La balise &lt;variable&gt; permet d'utiliser les champs calculés définis dans la lib.
 * name
 * label
 * comment
 * sqlType
 
-h5. <filters>
+##### &lt;filters&gt;
 
-La balise <filters> listent les champs qui sont pas disponibles dans la GUI
+La balise &lt;filters&gt; listent les champs qui sont pas disponibles dans la GUI
 
-h5. <filter>
+##### &lt;filter&gt;
 
-la balise <filter> décrit le champ indisponible dans le GUI à l'aide des attributs suivant :
+la balise &lt;filter&gt; décrit le champ indisponible dans le GUI à l'aide des attributs suivant :
 * table
 * column
 
@@ -207,7 +207,7 @@ La liste des axes avec les colonnes suivantes est affichée :
 ### Wizard de lancement
 
 Cette fonction correspond à l'action suivante à ajouter au menu.xml :
-```
+```xml
 <menu plugin="com.agf.segmentation.gui.plugin.SegmentationGuiPlugin" actionId="ClassificationWizardAction"/>
 ```
 
@@ -254,14 +254,14 @@ Cette balise contient une balise ```<handler-sql>``` pour chaque ```handler``` �
 
 #### Comment étendre un ```trigger``` ?
 
-La librairie contient un trigger insert, update et delete sur les tables PM_CLASSIFICATION et PM_CLASSIFICATION_STRUCTURE. Chacun de ces triggers peut être surchargé si nécéssaire dans l'application à l'aide des balises <append-to-trigger-delete>, <append-to-trigger-insert> et <append-to-trigger-update> dans le fichier datagen. En particulier, il sera nécéssaire de surcharger le trigger insert sur PM_CLASSIFICATION_STRUCTURE pour gérer les colonnes supplémentaires.
+La librairie contient un trigger insert, update et delete sur les tables PM_CLASSIFICATION et PM_CLASSIFICATION_STRUCTURE. Chacun de ces triggers peut être surchargé si nécéssaire dans l'application à l'aide des balises &lt;append-to-trigger-delete&gt;, &lt;append-to-trigger-insert&gt; et &lt;append-to-trigger-update&gt; dans le fichier datagen. En particulier, il sera nécéssaire de surcharger le trigger insert sur PM_CLASSIFICATION_STRUCTURE pour gérer les colonnes supplémentaires.
 
 Trois variables SQL sont disponibles pour cette extension :
 * @CREATE_VARIABLES : indique s'il faut ou non insérer les variables supplémentaires
 * @MAX_EXPRESSION_ID : plus grand id de PM_EXPRESSION. Insérer à partir de @MAX_EXPRESSION_ID+1
 * @CLASSIFICATION_ID : id de l'axe qui a déclanché le trigger.
 
-Les balises <append-to-trigger-XXXXX> contiennent un seul attribut qui correspond à la classe associée à une table dans le fichier ```datagen.xml``` comme ci-dessous :
+Les balises &lt;append-to-trigger-XXXXX&gt; contiennent un seul attribut qui correspond à la classe associée à une table dans le fichier ```datagen.xml``` comme ci-dessous :
 ```xml
 <entity name="com.agf.segmentation.server.data.Classification" table="PM_CLASSIFICATION">
 ```
@@ -336,7 +336,7 @@ Et dans le cas où la nouvelle preference permet d'ajouter ou remplacer un handl
 
 Les classes ```SegmentationSettingsCustomizer```, ```SegmentationWizardCustomizer``` et ```SegmentationResultCustomizer``` permettent d'ajouter des composants et des fonctionalités respectivement dans l'écran de configuration, de lancement, et de visualisation des résultats.
 
-h5. SegmentationSettingsCustomizer
+##### SegmentationSettingsCustomizer
 
 ```SegmentationSettingsCustomizer``` utilise les deux méthodes suivantes sur la classe ```ClassificationStructureLogic``` :
 ```java
@@ -349,7 +349,7 @@ Pour chaque champ ajouté dans les poches avec ```addSleeveExtensionfield()``` d
 
 La lib exécute ```datasource.load()``` entre les deux méthodes ```doPreDataSourceInit()``` et ```doPostDataSourceInit()```
 
-h5. SegmentationWizardCustomizer
+##### SegmentationWizardCustomizer
 
 Celle-ci utilise une seule méthode ```customizeWindow()``` :
 ```java
@@ -377,7 +377,7 @@ Pour chaque champ ajouté, il faut créer deux classes correspondantes :
 * ```PeriodSegmentationJobRequestFiller``` - afin d'ajouter dans une map passée en paramètre son nom et sa valeur
 * ```PeriodComponentValidator``` - afin de valider son contenu
 
-h5. SegmentationResultCustomizer
+##### SegmentationResultCustomizer
 
 Celle-ci utilise une seule méthode ```customizeWindow()```, il est impératif de faire appel à la méthode ```addGoButton()``` autrement les filtres sont inactifs :
 ```java
